@@ -1,0 +1,10 @@
+# Logs
+.commit-log.txt
+.commit-stdout.log
+.commit-stderr.log
+
+# macOS
+.DS_Store
+
+# launchd plist (not needed in repo)
+com.labs.dailycommit.plist
